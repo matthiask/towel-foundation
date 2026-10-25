@@ -4,6 +4,9 @@ Change log
 Next version
 ~~~~~~~~~~~~
 
+0.32 (2026-10-25)
+~~~~~~~~~~~~~~~~~
+
 - Fixed ``base.html`` (and every template extending it) by loading the
   ``static`` template tag library instead of ``staticfiles``, which was removed
   in Django 3.0.
