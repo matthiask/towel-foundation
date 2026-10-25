@@ -1,2 +1,2 @@
-VERSION = (0, 30, 0)
-__version__ = ".".join(map(str, VERSION))
+__version__ = "0.30.0"
+VERSION = tuple(map(int, __version__.split(".")))

@@ -11,6 +11,8 @@ Next version
 - Added GitHub Actions. Added Python 3.9 to 3.15 and Django 3.2, 4.2, 5.2, 6.0
   and 6.1 to the CI matrix.
 - Started publishing releases to PyPI using trusted publishing.
+- Converted the packaging metadata to ``pyproject.toml`` and switched the
+  build backend to hatchling.
 
 
 `0.30.0`_ (2022-05-19)
