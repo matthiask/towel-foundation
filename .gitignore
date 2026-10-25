@@ -9,3 +9,7 @@
 /build
 /towel_foundation.egg-info
 /MANIFEST
+.tox
+.coverage
+htmlcov
+.venv
