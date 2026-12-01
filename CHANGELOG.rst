@@ -4,6 +4,8 @@ Change log
 Next version
 ~~~~~~~~~~~~
 
+- Dropped support for Python 3.9.
+
 0.32 (2026-10-25)
 ~~~~~~~~~~~~~~~~~
 
